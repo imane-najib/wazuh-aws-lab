@@ -54,16 +54,13 @@ multi-OS (Linux & Windows).
 - Création d’utilisateur local
 - Analyse EDR avec Sysmon
 
+### Rapport et démonstration
 
+L’ensemble du projet, incluant :
 
-##  Captures d’écran
-- Agents actifs
-- Alertes Linux
-- Alertes Windows
-- Événements IAM
+  le rapport détaillé
 
-
-
+  la vidéo de démonstration
 
 ##  Informations académiques
 - **Étudiant** : Imane NAJIB  
